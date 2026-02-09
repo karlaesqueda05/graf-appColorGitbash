@@ -1,0 +1,62 @@
+/* Fondo general */
+.app-bg {
+    background: linear-gradient(135deg, #1f2933, #111827);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Tarjeta principal */
+.app-card {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Color picker grande */
+.color-picker-lg {
+    width: 80px;
+    height: 80px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Cuadro de color */
+.color-box-modern {
+    height: 160px;
+    border-radius: 15px;
+    border: 2px solid #e5e7eb;
+    transition: background-color 0.3s ease;
+}
+
+/* Caja de valores */
+.values-box {
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 1rem;
+}
+
+/* Ranges personalizados */
+.range-red::-webkit-slider-thumb {
+    background: #ff7f7f;
+}
+.range-green::-webkit-slider-thumb {
+    background: #16a34a;
+}
+.range-blue::-webkit-slider-thumb {
+    background: #2563eb;
+}
+
+/* Inputs */
+input[type="number"] {
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .app-card {
+        margin: 15px;
+    }
+}
